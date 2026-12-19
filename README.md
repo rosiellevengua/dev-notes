@@ -1,5 +1,5 @@
 # Dev Notes
 
-A place to keep notes from learning Git
+A place to keep notes from learning Git.
 Rosielle Vengua is the author
-Adding a line
+Adding a line!!
